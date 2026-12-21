@@ -1,0 +1,146 @@
+﻿[
+  {
+    "id": 1,
+    "ad": "Türk Kahvesi",
+    "kategori": "kahve",
+    "fiyat": 65,
+    "aciklama": "Geleneksel yöntemle pişirilmiş orta şekerli Türk kahvesi.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 2,
+    "ad": "Filtre Kahve",
+    "kategori": "kahve",
+    "fiyat": 75,
+    "aciklama": "Taze çekilmiş çekirdeklerden günlük demleme filtre kahve.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 3,
+    "ad": "Caffe Latte",
+    "kategori": "kahve",
+    "fiyat": 95,
+    "aciklama": "Espresso ve buharda ısıtılmış süt ile hazırlanır.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 4,
+    "ad": "Cappuccino",
+    "kategori": "kahve",
+    "fiyat": 95,
+    "aciklama": "Yoğun süt köpüklü klasik espresso bazlı kahve.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 5,
+    "ad": "Ev Yapımı Limonata",
+    "kategori": "soguk-icecek",
+    "fiyat": 70,
+    "aciklama": "Taze sıkılmış limon ve nane yapraklarıyla soğuk servis.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 6,
+    "ad": "Buzlu Americano",
+    "kategori": "soguk-icecek",
+    "fiyat": 85,
+    "aciklama": "Çift shot espresso, soğuk su ve buz.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 7,
+    "ad": "Çilekli Smoothie",
+    "kategori": "soguk-icecek",
+    "fiyat": 110,
+    "aciklama": "Taze çilek, yoğurt ve bal ile hazırlanan soğuk içecek.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 8,
+    "ad": "Soğuk Demleme Çay",
+    "kategori": "soguk-icecek",
+    "fiyat": 65,
+    "aciklama": "Şeftali aromalı ev yapımı buzlu çay.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 9,
+    "ad": "San Sebastian Cheesecake",
+    "kategori": "tatli",
+    "fiyat": 140,
+    "aciklama": "Akışkan kıvamlı, yanında çikolata sos ile servis edilir.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 10,
+    "ad": "Çikolatalı Brownie",
+    "kategori": "tatli",
+    "fiyat": 120,
+    "aciklama": "Bitter çikolatalı, içi hafif nemli sıcak brownie.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 11,
+    "ad": "Havuçlu Tarçınlı Kek",
+    "kategori": "tatli",
+    "fiyat": 95,
+    "aciklama": "Ceviz ve tarçınlı, günlük pişirilen ev keki.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 12,
+    "ad": "Tiramisu",
+    "kategori": "tatli",
+    "fiyat": 135,
+    "aciklama": "Mascarpone peyniri ve espresso ile hazırlanan İtalyan tatlısı.",
+    "vejetaryen": true,
+    "stokta": false
+  },
+  {
+    "id": 13,
+    "ad": "Kaşarlı Tost",
+    "kategori": "atistirmalik",
+    "fiyat": 90,
+    "aciklama": "Ekşi mayalı ekmek arasında bol kaşar peyniri.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 14,
+    "ad": "Tavuklu Sandviç",
+    "kategori": "atistirmalik",
+    "fiyat": 130,
+    "aciklama": "Izgara tavuk, yeşillik ve hardallı sos ile baget sandviç.",
+    "vejetaryen": false,
+    "stokta": true
+  },
+  {
+    "id": 15,
+    "ad": "Peynirli Kruvasan",
+    "kategori": "atistirmalik",
+    "fiyat": 105,
+    "aciklama": "Tereyağlı taze kruvasan, beyaz peynir ve domates.",
+    "vejetaryen": true,
+    "stokta": true
+  },
+  {
+    "id": 16,
+    "ad": "Ton Balıklı Salata",
+    "kategori": "atistirmalik",
+    "fiyat": 145,
+    "aciklama": "Akdeniz yeşillikleri, mısır, zeytin ve ton balığı.",
+    "vejetaryen": false,
+    "stokta": true
+  }
+]
